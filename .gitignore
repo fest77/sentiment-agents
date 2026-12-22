@@ -1,0 +1,31 @@
+# === IDE 配置 ===
+.idea/
+*.iml
+.vscode/
+
+# === 虚拟环境 ===
+venv/
+env/
+.venv/
+
+# === Python 编译产物 ===
+__pycache__/
+*.py[cod]
+*.so
+
+# === 缓存与日志 ===
+var/
+*.log
+.DS_Store
+.cache/
+
+# === 构建与打包 ===
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# === 敏感信息（务必检查） ===
+.env
+*.pem
+*.key
